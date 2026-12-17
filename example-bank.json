@@ -1,0 +1,66 @@
+{
+  "name": "计算机网络 示例题库",
+  "subtitle": "导入示例 · 单选 / 多选 / 判断 / 填空 / 简答",
+  "chapters": { "第1章": "概述", "第2章": "物理层", "第3章": "数据链路层", "第4章": "网络层", "第5章": "运输层", "第6章": "应用层" },
+  "questions": [
+    {
+      "id": "net-01", "type": "single",
+      "stem": "OSI 参考模型共分为几层？",
+      "options": ["4 层", "5 层", "7 层", "8 层"],
+      "answer": "C",
+      "analysis": "OSI 七层：物理层、数据链路层、网络层、运输层、会话层、表示层、应用层。",
+      "chapters": ["第1章"], "kps": ["OSI 模型"], "source": "示例卷"
+    },
+    {
+      "id": "net-02", "type": "single",
+      "stem": "下列哪种交换方式需要预先建立连接？",
+      "options": ["电路交换", "报文交换", "分组交换", "信元交换"],
+      "answer": "A",
+      "analysis": "电路交换分为连接建立、通信、连接释放三个阶段。",
+      "chapters": ["第1章"], "kps": ["交换方式"], "source": "示例卷"
+    },
+    {
+      "id": "net-03", "type": "multi",
+      "stem": "下列属于运输层协议的有？",
+      "options": ["TCP", "UDP", "IP", "HTTP"],
+      "answer": "AB",
+      "analysis": "IP 是网络层协议，HTTP 是应用层协议；TCP、UDP 属于运输层。",
+      "chapters": ["第5章"], "kps": ["运输层协议"], "source": "示例卷"
+    },
+    {
+      "id": "net-04", "type": "judge",
+      "stem": "TCP 是面向连接的可靠传输协议。",
+      "answer": "对",
+      "analysis": "TCP 通过确认、重传、序号等机制保证可靠传输。",
+      "chapters": ["第5章"], "kps": ["TCP"], "source": "示例卷"
+    },
+    {
+      "id": "net-05", "type": "judge",
+      "stem": "UDP 提供可靠传输服务。",
+      "answer": "错",
+      "analysis": "UDP 是无连接的、尽最大努力交付的不可靠传输协议。",
+      "chapters": ["第5章"], "kps": ["UDP"], "source": "示例卷"
+    },
+    {
+      "id": "net-06", "type": "fill",
+      "stem": "HTTP 的默认端口号是 ____。",
+      "answer": "80",
+      "analysis": "HTTP 默认端口 80，HTTPS 默认端口 443。",
+      "chapters": ["第6章"], "kps": ["HTTP"], "source": "示例卷"
+    },
+    {
+      "id": "net-07", "type": "essay",
+      "stem": "简述 TCP 三次握手的过程。",
+      "answer": "客户端向服务器发送 SYN 报文（携带初始序号）；服务器收到后回复 SYN+ACK 报文（确认客户端序号并携带自己的初始序号）；客户端再向服务器发送 ACK 报文确认，连接建立。",
+      "analysis": "三次握手用于同步双方的初始序号并确认双方收发能力正常。",
+      "chapters": ["第5章"], "kps": ["TCP"], "source": "示例卷"
+    },
+    {
+      "id": "net-08", "type": "essay",
+      "stem": "简述 CSMA/CD 的基本工作过程。",
+      "answer": "站点发送前先监听信道，信道空闲则发送；发送过程中继续监听，若检测到冲突则立即停止发送并发送强化冲突信号；然后按退避算法等待随机时间后重新尝试发送。",
+      "analysis": "核心是“先听后发、边发边听、冲突停发、随机重发”。",
+      "chapters": ["第3章"], "kps": ["CSMA/CD"], "source": "示例卷"
+    }
+  ]
+}
